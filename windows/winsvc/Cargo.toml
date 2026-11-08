@@ -1,0 +1,16 @@
+[package]
+name = "winsvc"
+
+version.workspace = true
+authors.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+repository.workspace = true
+license.workspace = true
+
+[dependencies]
+clap = { version = "4.6.1", features = ["cargo"] }
+
+[dependencies.windows]
+version = "0.62.2"
+features = ["Win32_System_Services"]

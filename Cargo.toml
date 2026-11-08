@@ -12,6 +12,7 @@ members = [
   "scraper/html2md",
   "serde/field-attr",
   "windows/winrm",
+  "windows/winsvc",
   "windows/wmi",
 ]
 
