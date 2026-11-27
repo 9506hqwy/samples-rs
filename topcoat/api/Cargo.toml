@@ -1,0 +1,14 @@
+[package]
+name = "topcoat-api"
+rust-version = "1.99"
+
+version.workspace = true
+authors.workspace = true
+edition.workspace = true
+repository.workspace = true
+license.workspace = true
+
+[dependencies]
+serde = { version = "1.0.229", features = ["derive"] }
+tokio = { version = "1.54.1", features = ["rt-multi-thread", "macros"] }
+topcoat = "0.12.1"
