@@ -12,6 +12,7 @@ members = [
   "scraper/html2md",
   "serde/field-attr",
   "topcoat/api",
+  "topcoat/errorhandling",
   "topcoat/hello",
   "topcoat/request",
   "topcoat/response",
