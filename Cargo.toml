@@ -13,6 +13,7 @@ members = [
   "serde/field-attr",
   "topcoat/api",
   "topcoat/hello",
+  "topcoat/request",
   "topcoat/routing",
   "windows/winrm",
   "windows/winsvc",
