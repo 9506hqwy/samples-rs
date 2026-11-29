@@ -21,6 +21,7 @@ members = [
   "topcoat/request",
   "topcoat/response",
   "topcoat/routing",
+  "topcoat/serverside",
   "windows/winrm",
   "windows/winsvc",
   "windows/wmi",
