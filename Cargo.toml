@@ -15,6 +15,7 @@ members = [
   "topcoat/assets",
   "topcoat/errorhandling",
   "topcoat/hello",
+  "topcoat/openapi",
   "topcoat/request",
   "topcoat/response",
   "topcoat/routing",
