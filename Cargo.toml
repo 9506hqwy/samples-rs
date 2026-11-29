@@ -13,6 +13,7 @@ members = [
   "serde/field-attr",
   "topcoat/api",
   "topcoat/assets",
+  "topcoat/clientside",
   "topcoat/database",
   "topcoat/errorhandling",
   "topcoat/hello",
