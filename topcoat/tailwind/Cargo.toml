@@ -1,0 +1,18 @@
+[package]
+name = "topcoat-tailwind"
+rust-version = "1.99"
+
+version.workspace = true
+authors.workspace = true
+edition.workspace = true
+repository.workspace = true
+license.workspace = true
+
+[build-dependencies]
+topcoat = { version = "0.12.1", default-features = false, features = [
+  "tailwind",
+] }
+
+[dependencies]
+tokio = { version = "1.54.1", features = ["rt-multi-thread", "macros"] }
+topcoat = { version = "0.12.1", features = ["tailwind"] }

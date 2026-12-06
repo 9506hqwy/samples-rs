@@ -23,6 +23,7 @@ members = [
   "topcoat/response",
   "topcoat/routing",
   "topcoat/serverside",
+  "topcoat/tailwind",
   "windows/winrm",
   "windows/winsvc",
   "windows/wmi",
