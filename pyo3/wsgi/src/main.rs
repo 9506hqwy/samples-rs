@@ -17,9 +17,9 @@ fn main() {
 
     let debug: bool = matches.get_flag("DEBUG");
 
-    println!("serving ... {:?}:{:?}", &host, port);
-    println!("application : {:?}", &application);
-    println!("debug : {:?}", &debug);
+    println!("serving ... {:?}:{:?}", host, port);
+    println!("application : {:?}", application);
+    println!("debug : {:?}", debug);
 
     let running = Arc::new(AtomicBool::new(true));
     let shutdown_flag = Arc::clone(&running);

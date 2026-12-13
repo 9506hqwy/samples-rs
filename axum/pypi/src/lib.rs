@@ -173,7 +173,7 @@ async fn files(
 
         let file = model::ProjectFile {
             filename: pkg.filename.clone(),
-            url: format!("http://{}/packages/{}", host, &pkg.filename),
+            url: format!("http://{}/packages/{}", host, pkg.filename),
             hashes,
             size: pkg.size,
             upload_time: update_time.map(|t| t.to_rfc3339_opts(SecondsFormat::Micros, true)),

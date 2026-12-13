@@ -70,7 +70,7 @@ impl WsgiService {
     pub fn exec(&self, req: Request, stream: &mut TcpStream) -> Result<(), CPyError> {
         let environ = WsgiEnviron::new(&req, self.remote_addr.ip().to_string(), self.debug)?;
         if self.debug {
-            println!("{:?}", &environ);
+            println!("{:?}", environ);
         }
 
         Python::attach(|py| {
