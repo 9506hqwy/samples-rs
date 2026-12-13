@@ -11,6 +11,7 @@ members = [
   "rss/rss2md",
   "scraper/html2md",
   "serde/field-attr",
+  "topcoat/account-book",
   "topcoat/api",
   "topcoat/assets",
   "topcoat/attrs",
