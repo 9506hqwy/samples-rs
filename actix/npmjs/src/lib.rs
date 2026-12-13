@@ -84,7 +84,7 @@ async fn get_archive(
         .collect();
 
     if let Some(pkg) = pkgs.first()
-        && let Ok(file) = NamedFile::open_async(&pkg.path).await
+        && let Ok(file) = NamedFile::open(&pkg.path)
     {
         Either::Left(file)
     } else {
