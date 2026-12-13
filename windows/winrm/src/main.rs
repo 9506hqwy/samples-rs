@@ -66,7 +66,7 @@ fn main() -> Result<(), Error> {
         let mut at_end = enumerator.AtEndOfStream()?;
         while !at_end.as_bool() {
             let item = enumerator.ReadItem()?;
-            let xml = item.to_string();
+            let xml = item.display().to_string();
 
             let doc = XmlDocument::new()?;
             doc.LoadXml(&HSTRING::from(xml))?;
@@ -78,7 +78,7 @@ fn main() -> Result<(), Error> {
                 let name = node.LocalName()?;
                 let name: IReference<HSTRING> = name.cast()?;
                 let value = node.InnerText()?;
-                obj.insert(name.GetString()?.to_string_lossy(), value.to_string_lossy());
+                obj.insert(name.Value()?.to_string_lossy(), value.to_string_lossy());
             }
 
             objs.push(obj);

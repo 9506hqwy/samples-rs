@@ -110,7 +110,10 @@ fn main() -> Result<(), Error> {
                     break;
                 }
 
-                obj.insert(name.to_string(), value(&val, ty).unwrap_or(CimType::Empty));
+                obj.insert(
+                    name.display().to_string(),
+                    value(&val, ty).unwrap_or(CimType::Empty),
+                );
             }
 
             objs.push(obj);
@@ -169,7 +172,9 @@ fn value(value: &VARIANT, ty: i32) -> Option<CimType> {
         4 => Some(CimType::Real32(unsafe { v000.fltVal })),  // CIM_REAL32
         5 => Some(CimType::Real64(unsafe { v000.dblVal })),  // CIM_REAL64
         11 => Some(CimType::Boolean(unsafe { v000.boolVal.as_bool() })), // CIM_BOOLEAN
-        8 => Some(CimType::String(unsafe { v000.bstrVal.to_string() })), // CIM_STRING
+        8 => Some(CimType::String(unsafe {
+            v000.bstrVal.display().to_string()
+        })), // CIM_STRING
         _ => None,
     }
 }
